@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado de la compra</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+    <div class="menu">
+        <h1>Resultado de la compra</h1>
+
+        <p>Cliente: {{ resultado.nombre }}</p>
+
+        <p>Subtotal: ${{ resultado.subtotal }}</p>
+
+        <p>Descuento: {{ resultado.porcentaje }}%
+           (${{ resultado.descuento }})</p>
+
+        <p><strong>Total a pagar:
+           ${{ resultado.total }}</strong></p>
+
+        <a href="/ejercicio1">Volver al formulario</a>
+        <br>
+        <br>
+        <a href="/">Volver al menú</a>
+    </div>
+</body>
+</html>
